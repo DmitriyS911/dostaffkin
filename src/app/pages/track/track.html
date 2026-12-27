@@ -54,8 +54,8 @@
                 </div>
             </div>
             <div class="track-info">
-                <div> class="track-status-title">Статус данной посылки:</div>
-                <div> class="track-status-list" id="trackStatusList">
+                <div class="track-status-title">Статус данной посылки:</div>
+                <div class="track-status-list" id="trackStatusList">
                     @for (status of trackResult()?.statuses; track status.type + status.date) {
                     <div class="track-status" [class]="status.type">
                         <img class="track-status-icon" [src]="'images/icons/' + status.type + '.svg'"
@@ -67,6 +67,7 @@
                     </div>
                     }
                 </div>
+            </div>
         </section>
     </main>
 </div>
